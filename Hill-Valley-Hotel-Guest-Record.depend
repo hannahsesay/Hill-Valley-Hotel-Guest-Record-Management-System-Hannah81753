@@ -1,0 +1,35 @@
+# depslib dependency file v1.0
+1779192109 source:c:\users\rainatu\desktop\hannah sesay\hill-valley-hotel-guest-record\main.cpp
+	<iostream>
+	<limits>
+	<string>
+	"Hotel.h"
+	"Admin.h"
+
+1779192108 c:\users\rainatu\desktop\hannah sesay\hill-valley-hotel-guest-record\include\hotel.h
+	<vector>
+	<string>
+	"Guest.h"
+
+1779189708 c:\users\rainatu\desktop\hannah sesay\hill-valley-hotel-guest-record\include\guest.h
+	<string>
+
+1779189703 source:c:\users\rainatu\desktop\hannah sesay\hill-valley-hotel-guest-record\src\guest.cpp
+	"Guest.h"
+	<iostream>
+
+1779192109 source:c:\users\rainatu\desktop\hannah sesay\hill-valley-hotel-guest-record\src\hotel.cpp
+	"Hotel.h"
+	<iostream>
+	<string>
+
+1779192503 c:\users\rainatu\desktop\hannah sesay\hill-valley-hotel-guest-record\include\admin.h
+	"Hotel.h"
+	<string>
+
+1779192494 source:c:\users\rainatu\desktop\hannah sesay\hill-valley-hotel-guest-record\src\admin.cpp
+	"Admin.h"
+	<iostream>
+	<string>
+	<limits>
+
